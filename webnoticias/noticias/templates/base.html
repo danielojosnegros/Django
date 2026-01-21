@@ -1,0 +1,33 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+    <title>{%block titulo%} {%endblock%}</title>
+</head>
+<body>
+     <div class="contenedor">
+        <header>
+            <h1>{% block htitulo %} {% endblock %}</h1>
+            <nav>
+                <a href="{% url 'inicio' %}">Inicio</a>
+                <a href="{% url 'inicio' %}">Formulario</a>
+                <a href="{% url 'inicio' %}">Noticias</a>
+                
+            </nav>
+        </header>
+        <main>
+            {% block contenido %}{% endblock %}
+        </main>
+        <footer>
+            {% block footer %}
+                <p>Pagina realizada por Daniel Ojosnegros</p>
+            {% endblock %}
+        </footer>
+    </div>
+
+    
+</body>
+</html>
